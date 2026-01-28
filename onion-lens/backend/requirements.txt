@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+shodan
+mmh3
+requests[socks]
+python-dotenv
